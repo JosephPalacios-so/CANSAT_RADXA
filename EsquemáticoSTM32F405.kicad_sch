@@ -18394,7 +18394,7 @@
 			(uuid "2b64e284-e25b-40e9-a91c-a2a46a657fd7")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "X1")
 					(unit 1)
@@ -18508,7 +18508,7 @@
 			(uuid "1250d15c-d161-467d-b6ca-f354c61f8bf9")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "C15")
 					(unit 1)
@@ -18598,7 +18598,7 @@
 			(uuid "10f7fdd7-affe-4d5d-96e0-efadf5b85535")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "R7")
 					(unit 1)
@@ -18710,7 +18710,7 @@
 			(uuid "4aa4de58-3362-45ae-8f8b-c152aee02f68")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "C12")
 					(unit 1)
@@ -18825,7 +18825,7 @@
 			(uuid "77c72c21-f37a-4215-aa05-a117f772298e")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "R10")
 					(unit 1)
@@ -18914,7 +18914,7 @@
 			(uuid "e59a05fc-a390-4780-a6e8-95a3705371c4")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "R8")
 					(unit 1)
@@ -18990,7 +18990,7 @@
 			(uuid "b4528744-5ed9-454b-92b6-4171e156523c")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "#PWR048")
 					(unit 1)
@@ -19068,7 +19068,7 @@
 			(uuid "ecaabc72-b6d6-4fad-833e-226011e5bec5")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "#PWR035")
 					(unit 1)
@@ -19146,7 +19146,7 @@
 			(uuid "11d1027a-06bf-4d2c-b557-7d7f00bfa950")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "#PWR062")
 					(unit 1)
@@ -19261,7 +19261,7 @@
 			(uuid "442db5ef-076f-4bca-bb9f-06245c71346c")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "R11")
 					(unit 1)
@@ -19376,7 +19376,7 @@
 			(uuid "0ec60fae-77ac-4d8f-9ec4-cc71a05b01dd")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "C19")
 					(unit 1)
@@ -19453,7 +19453,7 @@
 			(uuid "6450f93e-ee8c-4499-b896-9354975b8dc4")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "#PWR043")
 					(unit 1)
@@ -19567,7 +19567,7 @@
 			(uuid "16015601-d2c1-4567-af95-e1f83ef599a9")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "C16")
 					(unit 1)
@@ -19643,7 +19643,7 @@
 			(uuid "bd71fe11-f95b-4330-99da-4f24b97ee5a7")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "#PWR031")
 					(unit 1)
@@ -19758,7 +19758,7 @@
 			(uuid "e5627886-2f22-4984-9b4f-423dbc0ea37c")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "U13")
 					(unit 1)
@@ -19837,7 +19837,7 @@
 			(uuid "a8535c0d-2666-47c4-8247-80943a64a5ee")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "#PWR046")
 					(unit 1)
@@ -19914,7 +19914,7 @@
 			(uuid "319015a5-802c-459f-baf1-29fa25544859")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "#PWR044")
 					(unit 1)
@@ -19992,7 +19992,7 @@
 			(uuid "6560d11c-c278-47e6-a07c-f823b8fa4bac")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "#PWR096")
 					(unit 1)
@@ -20070,7 +20070,7 @@
 			(uuid "45aec3cf-ded7-4b8d-8a30-9e4976894aa6")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "#PWR039")
 					(unit 1)
@@ -20146,7 +20146,7 @@
 			(uuid "420e09ff-b032-44ab-a8d9-b942f9aff043")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "#PWR040")
 					(unit 1)
@@ -20224,7 +20224,7 @@
 			(uuid "d15ae1c5-e994-4222-bd8d-079d4a26e200")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "#PWR038")
 					(unit 1)
@@ -20337,7 +20337,7 @@
 			(uuid "edd84b68-9b8e-48e4-8908-3cfabf7a8927")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "C22")
 					(unit 1)
@@ -20451,7 +20451,7 @@
 			(uuid "25f4d3de-e2cd-4e23-a8f1-34684fc738d7")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "C14")
 					(unit 1)
@@ -20528,7 +20528,7 @@
 			(uuid "26a97a40-4285-4cfd-9b58-12e14b40254f")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "#PWR049")
 					(unit 1)
@@ -20643,7 +20643,7 @@
 			(uuid "e7dfb81e-2dc7-4fa3-b73b-44a9f8bdfce8")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "C21")
 					(unit 1)
@@ -20721,7 +20721,7 @@
 			(uuid "291b2064-3673-444f-8f18-48f07a0ffc37")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "#PWR042")
 					(unit 1)
@@ -21021,7 +21021,7 @@
 			(uuid "a7836234-0867-4251-ac09-f5b4916dcf5c")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "U4")
 					(unit 1)
@@ -21320,7 +21320,7 @@
 			(uuid "a7836234-0867-4251-ac09-f5b4916dcf5d")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "U4")
 					(unit 2)
@@ -21435,7 +21435,7 @@
 			(uuid "4fd16cd6-0c34-4f8c-a1f9-61eb1f9df2e4")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "C11")
 					(unit 1)
@@ -21511,7 +21511,7 @@
 			(uuid "24698ddb-5a72-48aa-a389-6ba0a7171977")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "#PWR095")
 					(unit 1)
@@ -21588,7 +21588,7 @@
 			(uuid "5af6d890-ed42-4a34-b899-f9032f2a37a2")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "#PWR045")
 					(unit 1)
@@ -21667,7 +21667,7 @@
 			(uuid "6244deab-ac68-4008-9b1c-b3f185ecb5af")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "#PWR047")
 					(unit 1)
@@ -21797,7 +21797,7 @@
 			(uuid "7cfa2d92-cdc5-4495-a5dc-a3fe0d637d5e")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "H1")
 					(unit 1)
@@ -21910,7 +21910,7 @@
 			(uuid "79f3e3f5-6846-4aa9-945f-3673f49e0f20")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "L3")
 					(unit 1)
@@ -22046,7 +22046,7 @@
 			(uuid "4ab95163-2151-4818-b6e8-4b440ad0f658")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "C23")
 					(unit 1)
@@ -22139,7 +22139,7 @@
 			(uuid "2fdf205f-ab61-4b2a-b773-64120d4fff2f")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "C18")
 					(unit 1)
@@ -22253,7 +22253,7 @@
 			(uuid "333b636b-80eb-44c5-85fd-a2258dade061")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "C17")
 					(unit 1)
@@ -22374,7 +22374,7 @@
 			(uuid "2c88e55d-58a2-46b8-8e31-5bb467dac5e6")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "X2")
 					(unit 1)
@@ -22487,7 +22487,7 @@
 			(uuid "4e6bde75-0b4e-4ee8-9dd2-0078472aa92a")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "SW3")
 					(unit 1)
@@ -22601,7 +22601,7 @@
 			(uuid "fd417285-b19c-48d9-b842-886785b7185c")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "C13")
 					(unit 1)
@@ -22680,7 +22680,7 @@
 			(uuid "5d7117fd-8555-471e-8491-062e72219ac6")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "#PWR063")
 					(unit 1)
@@ -22756,7 +22756,7 @@
 			(uuid "769eb21f-5ad1-48c0-af31-7b20a069c2ff")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "#PWR0106")
 					(unit 1)
@@ -22871,7 +22871,7 @@
 			(uuid "90d341cd-a70c-4adf-9fa7-5df759d41928")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "C20")
 					(unit 1)
@@ -22947,7 +22947,7 @@
 			(uuid "f29e80ec-4bda-408a-8dee-ea5f45023e3d")
 		)
 		(instances
-			(project "ARLISS_STM32_2026"
+			(project "CM4-BOARD"
 				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f/55efcca8-1297-47b0-ad35-b3f1b6f19299"
 					(reference "#PWR032")
 					(unit 1)

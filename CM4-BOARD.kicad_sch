@@ -1,0 +1,152 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "9719ea46-14c4-4409-9c57-49dd5454c03f")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 48.26 34.29)
+		(size 38.1 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "55efcca8-1297-47b0-ad35-b3f1b6f19299")
+		(property "Sheetname" "CORE_CM4_RADXA"
+			(at 48.26 33.5784 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MAIN_CM4.kicad_sch"
+			(at 48.26 57.7346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "CM4-BOARD"
+				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 166.37 34.29)
+		(size 40.64 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8549a18f-8dc0-4c64-a4df-732ef1c8a382")
+		(property "Sheetname" "Alimentacion"
+			(at 166.37 33.5784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 166.37 60.2746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "CM4-BOARD"
+				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 111.76 34.29)
+		(size 33.02 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "90e9a371-b783-4b2a-a8c2-544713e1ebd2")
+		(property "Sheetname" "SENSORES"
+			(at 111.76 33.5784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SENSORES.kicad_sch"
+			(at 111.76 59.0046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "CM4-BOARD"
+				(path "/9719ea46-14c4-4409-9c57-49dd5454c03f"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
